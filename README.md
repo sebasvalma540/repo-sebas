@@ -1,4 +1,4 @@
-# repo-sebas
+# REPOSITORIO DE SEBAS :)
 Repositor de practica en Github 
 
 ## descripción
